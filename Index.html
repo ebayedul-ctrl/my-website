@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Trade - Global Import Export Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Loading Animation -->
+    <div class="loader-wrapper">
+        <div class="loader">
+            <div class="loader-text">NEXORA TRADE</div>
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">NEXORA<span class="gold"> TRADE</span></span>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#markets" class="nav-link">Markets</a></li>
+                <li><a href="#sourcing" class="nav-link">Sourcing</a></li>
+                <li><a href="#logistics" class="nav-link">Logistics</a></li>
+                <li><a href="#insights" class="nav-link">Insights</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#quote" class="nav-btn">Get Quote <i class="fas fa-arrow-right"></i></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dark/Light Mode Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="animate-text">
+                        <span class="line">Global Trade.</span>
+                        <span class="line gold">Simplified.</span>
+                    </h1>
+                    <p class="hero-subtitle">Bridging Continents, Building Commerce</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Countries</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="1000">0</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">Satisfaction %</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn-primary">Start Trading <i class="fas fa-globe"></i></a>
+                        <a href="#markets" class="btn-secondary">Explore Markets <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-cards">
+                        <div class="card card-1"><i class="fas fa-ship"></i> Maritime</div>
+                        <div class="card card-2"><i class="fas fa-plane"></i> Air</div>
+                        <div class="card card-3"><i class="fas fa-truck"></i> Land</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Indicators -->
+        <section class="trust-section">
+            <div class="container">
+                <div class="trust-badges">
+                    <div class="badge"><i class="fas fa-certificate"></i> ISO 9001</div>
+                    <div class="badge"><i class="fas fa-handshake"></i> GLOBAL COMPACT</div>
+                    <div class="badge"><i class="fas fa-shield-alt"></i> RCS Certified</div>
+                </div>
+                <div class="client-carousel">
+                    <div class="carousel-track">
+                        <span>DHL</span>
+                        <span>MAERSK</span>
+                        <span>FedEx</span>
+                        <span>KUEHNE+NAGEL</span>
+                        <span>DSV</span>
+                        <span>PANALPINA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="markets" class="services">
+            <div class="container">
+                <h2 class="section-title">Our <span class="gold">Services</span></h2>
+                <p class="section-subtitle">Comprehensive trade solutions tailored for you</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Market Intelligence</h3>
+                        <p>Real-time market data and trend analysis</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-search"></i>
+                        <h3>Sourcing & Procurement</h3>
+                        <p>Find the best suppliers worldwide</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-check-double"></i>
+                        <h3>Quality Control</h3>
+                        <p>Rigorous inspection and certification</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-ship"></i>
+                        <h3>Freight Forwarding</h3>
+                        <p>Multi-modal transport solutions</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-file-invoice"></i>
+                        <h3>Customs Clearance</h3>
+                        <p>Hassle-free documentation and compliance</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-warehouse"></i>
+                        <h3>Warehouse Solutions</h3>
+                        <p>Strategic storage and distribution</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Pulse (Interactive) -->
+        <section id="insights" class="market-pulse">
+            <div class="container">
+                <h2 class="section-title">Market <span class="gold">Pulse</span></h2>
+                <div class="market-ticker">
+                    <div class="ticker-wrap">
+                        <div class="ticker">
+                            <span>🌾 Wheat: $345/MT <span class="up">▲2.3%</span></span>
+                            <span>⚡ Crude: $82/bbl <span class="down">▼0.8%</span></span>
+                            <span>🛢️ LNG: $12.5/MMBtu <span class="up">▲1.2%</span></span>
+                            <span>⚙️ Steel: $680/MT <span class="up">▲0.5%</span></span>
+                            <span>☕ Coffee: $195/lb <span class="down">▼1.1%</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-filters">
+                    <button class="filter-btn active" data-region="all">All Regions</button>
+                    <button class="filter-btn" data-region="asia">Asia</button>
+                    <button class="filter-btn" data-region="europe">Europe</button>
+                    <button class="filter-btn" data-region="americas">Americas</button>
+                    <button class="filter-btn" data-region="africa">Africa</button>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <!-- Products will be loaded via JS -->
+                </div>
+
+                <!-- Currency Converter -->
+                <div class="currency-converter">
+                    <h3>Currency Converter <i class="fas fa-exchange-alt"></i></h3>
+                    <div class="converter-box">
+                        <input type="number" id="amount" placeholder="Amount" value="100">
+                        <select id="fromCurrency">
+                            <option value="USD">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="GBP">GBP</option>
+                            <option value="CNY">CNY</option>
+                            <option value="SGD">SGD</option>
+                        </select>
+                        <i class="fas fa-arrow-right"></i>
+                        <select id="toCurrency">
+                            <option value="EUR">EUR</option>
+                            <option value="USD">USD</option>
+                            <option value="GBP">GBP</option>
+                            <option value="CNY">CNY</option>
+                            <option value="SGD">SGD</option>
+                        </select>
+                        <div class="result" id="conversionResult">0.00</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Nexora Section -->
+        <section class="why-nexora">
+            <div class="container">
+                <h2 class="section-title">Why <span class="gold">Nexora</span></h2>
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-headset"></i>
+                        <h4>24/7 Support</h4>
+                        <p>Round-the-clock assistance in 12 languages</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h4>Real-time Tracking</h4>
+                        <p>End-to-end shipment visibility</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-virus"></i>
+                        <h4>Risk Management</h4>
+                        <p>Comprehensive trade risk assessment</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-balance-scale"></i>
+                        <h4>Compliance Guaranteed</h4>
+                        <p>100% regulatory compliance</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">Client <span class="gold">Success</span></h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="client-img"><i class="fas fa-user-circle"></i></div>
+                        <div class="stars">★★★★★</div>
+                        <p>"Nexora Trade transformed our supply chain. Unmatched expertise."</p>
+                        <h4>Sarah Chen</h4>
+                        <span>CEO, Asia Pacific Imports</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="client-img"><i class="fas fa-user-circle"></i></div>
+                        <div class="stars">★★★★★</div>
+                        <p>"Their market intelligence saved us millions in procurement."</p>
+                        <h4>Michael Rodriguez</h4>
+                        <span>Director, EuroTrade Group</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="client-img"><i class="fas fa-user-circle"></i></div>
+                        <div class="stars">★★★★★</div>
+                        <p>"The logistics team is exceptional. Highly recommended."</p>
+                        <h4>Amara Okafor</h4>
+                        <span>COO, African Markets Ltd</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Global <span class="gold">Presence</span></h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="office">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Singapore</h4>
+                            <p>Marina Bay Financial Centre</p>
+                        </div>
+                        <div class="office">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Dubai</h4>
+                            <p>Jumeirah Business Centre</p>
+                        </div>
+                        <div class="office">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>London</h4>
+                            <p>Canary Wharf</p>
+                        </div>
+                        <div class="office">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Shanghai</h4>
+                            <p>Pudong Finance Tower</p>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <input type="text" placeholder="Company Name">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <h3>Stay Ahead in Global Trade</h3>
+                <p>Subscribe for market insights and exclusive reports</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit"><i class="fas fa-envelope"></i> Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Nexora Trade</h4>
+                    <p>Global import-export solutions bridging continents since 2020.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#markets">Markets</a></li>
+                        <li><a href="#sourcing">Sourcing</a></li>
+                        <li><a href="#logistics">Logistics</a></li>
+                        <li><a href="#insights">Insights</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Compliance</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Nexora Trade. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
